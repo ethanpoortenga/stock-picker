@@ -2001,5 +2001,16 @@
     "target_price": 37.86,
     "result": null,
     "actual_return": null
+  },
+  {
+    "date": "2026-12-02",
+    "ticker": "CAH",
+    "price_at_pick": 265.27,
+    "score": 105.0,
+    "rsi": 38.1,
+    "five_day_return": -2.46,
+    "target_price": 267.92,
+    "result": null,
+    "actual_return": null
   }
 ]
