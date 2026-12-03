@@ -2012,5 +2012,16 @@
     "target_price": 267.92,
     "result": null,
     "actual_return": null
+  },
+  {
+    "date": "2026-12-03",
+    "ticker": "BF-B",
+    "price_at_pick": 29.11,
+    "score": 100.0,
+    "rsi": 43.4,
+    "five_day_return": -2.61,
+    "target_price": 29.4,
+    "result": null,
+    "actual_return": null
   }
 ]
