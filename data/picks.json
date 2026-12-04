@@ -2023,5 +2023,16 @@
     "target_price": 29.4,
     "result": null,
     "actual_return": null
+  },
+  {
+    "date": "2026-12-04",
+    "ticker": "RSG",
+    "price_at_pick": 247.2,
+    "score": 93.0,
+    "rsi": 40.2,
+    "five_day_return": -2.74,
+    "target_price": 249.67,
+    "result": null,
+    "actual_return": null
   }
 ]
