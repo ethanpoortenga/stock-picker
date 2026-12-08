@@ -2034,5 +2034,16 @@
     "target_price": 249.67,
     "result": null,
     "actual_return": null
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "FDX",
+    "price_at_pick": 309.15,
+    "score": 93.0,
+    "rsi": 35.8,
+    "five_day_return": -2.18,
+    "target_price": 312.24,
+    "result": null,
+    "actual_return": null
   }
 ]
