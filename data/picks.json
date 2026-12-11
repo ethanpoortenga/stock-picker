@@ -2067,5 +2067,16 @@
     "target_price": 236.23,
     "result": null,
     "actual_return": null
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "ROL",
+    "price_at_pick": 36.46,
+    "score": 83.0,
+    "rsi": 37.6,
+    "five_day_return": -1.09,
+    "target_price": 36.82,
+    "result": null,
+    "actual_return": null
   }
 ]
