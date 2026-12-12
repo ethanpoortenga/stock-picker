@@ -2078,5 +2078,16 @@
     "target_price": 36.82,
     "result": null,
     "actual_return": null
+  },
+  {
+    "date": "2026-12-12",
+    "ticker": "TSN",
+    "price_at_pick": 62.74,
+    "score": 90.0,
+    "rsi": 40.2,
+    "five_day_return": -1.23,
+    "target_price": 63.37,
+    "result": null,
+    "actual_return": null
   }
 ]
