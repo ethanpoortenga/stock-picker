@@ -2100,5 +2100,16 @@
     "target_price": 63.51,
     "result": null,
     "actual_return": null
+  },
+  {
+    "date": "2026-12-16",
+    "ticker": "EIX",
+    "price_at_pick": 62.88,
+    "score": 85.0,
+    "rsi": 52.1,
+    "five_day_return": -1.57,
+    "target_price": 63.51,
+    "result": null,
+    "actual_return": null
   }
 ]
