@@ -2111,5 +2111,16 @@
     "target_price": 63.51,
     "result": null,
     "actual_return": null
+  },
+  {
+    "date": "2026-12-17",
+    "ticker": "O",
+    "price_at_pick": 57.98,
+    "score": 100.0,
+    "rsi": 34.9,
+    "five_day_return": -2.23,
+    "target_price": 58.56,
+    "result": null,
+    "actual_return": null
   }
 ]
